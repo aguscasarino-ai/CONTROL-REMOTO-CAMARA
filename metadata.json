@@ -1,0 +1,6 @@
+{
+  "name": "Remote Shutter",
+  "description": "Usa tu PC como control remoto para la cámara de tu iPhone. Toma fotos y graba videos a distancia.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
